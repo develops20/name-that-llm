@@ -1,0 +1,42 @@
+# Everything under local/ is for this machine only (briefing, Kaggle API ops, cleanup).
+name-that-llm/local/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks — source of truth is .py (paste into Kaggle manually)
+*.ipynb
+
+# Local caches & scraped Kaggle research
+.cache/
+name-that-llm/.cache/
+
+# OOF / feature caches (regenerate with local_oof_cv_harness + trainers)
+name-that-llm/oof_cache/
+
+# Kaggle run logs (export from site)
+name-that-llm/NB153*.log
+name-that-llm/logs/
+
+# Local submission scratch
+name-that-llm/submission.parquet
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets (never commit)
+.kaggle/
+kaggle.json
+**/credentials.json
+.env
+.env.*
